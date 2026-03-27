@@ -3,3 +3,27 @@ e70f1b9 Adiciona : em vez de =
 86c9ae3 Adiciona Nome Completo do curso
 f9bde0d Adiciona a pagina index.html
 d678b2f Adicionar o ficheiro README.MD
+commit 3db251758cf4ad418ac06527fcf5fb1096b86a5e
+Author: João Silva <aluno13344@damiaodegoes.ptmkdir website-pessoalcd website-pessoalgit initgit config --global user.email aluno13344@damiaodegoes.pt>
+Date:   Fri Mar 27 15:58:12 2026 +0000
+
+    Adiciona caps ao nome e curso
+
+diff --git a/index.html b/index.html
+index 54da772..858043a 100644
+--- a/index.html
++++ b/index.html
+@@ -1,2 +1,2 @@
+-nome: Lucas Henriques
+-curso: Tecnico de Programação de Sistemas Informaticos
++Nome:Lucas Henriques
++Curso:Tecnico de Programação de Sistemas Informaticos
+diff --git a/index.html b/index.html
+index 54da772..858043a 100644
+--- a/index.html
++++ b/index.html
+@@ -1,2 +1,2 @@
+-nome: Lucas Henriques
+-curso: Tecnico de Programação de Sistemas Informaticos
++Nome:Lucas Henriques
++Curso:Tecnico de Programação de Sistemas Informaticos
