@@ -1,0 +1,5 @@
+3db2517 Adiciona caps ao nome e curso
+e70f1b9 Adiciona : em vez de =
+86c9ae3 Adiciona Nome Completo do curso
+f9bde0d Adiciona a pagina index.html
+d678b2f Adicionar o ficheiro README.MD
